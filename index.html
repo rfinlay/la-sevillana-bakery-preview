@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La Sevillana Bakery | Pan dulce, menudo, barbacoa | El Paso | Sample preview</title>
+<meta name="description" content="Sample preview site for La Sevillana Bakery, 508 Emerson St, El Paso. Pan dulce, cakes, menudo, barbacoa. Serving the Northeast for 32+ years.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --tile:#1f4e79; --tile-d:#163a5b; --terracotta:#c4572a; --terra-d:#a2461f;
+    --sand:#f7efe2; --paper:#fffaf3; --ink:#2a2420; --muted:#6b5f57; --line:#e8dccb; --gold:#e3b04b;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--sand);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;overflow-wrap:break-word;padding-bottom:84px}
+  @media(min-width:720px){body{padding-bottom:0}}
+  html[data-lang="en"] [lang="es"]{display:none !important}
+  html[data-lang="es"] [lang="en"]{display:none !important}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  a{color:var(--terra-d)}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+  .sample{background:var(--ink);color:#efe3d0;font-size:13px;text-align:center;padding:8px 14px;line-height:1.4}
+  .sample b{color:var(--gold)}
+
+  /* talavera tile band */
+  .tiles{height:14px;background:
+    repeating-linear-gradient(90deg, var(--tile) 0 28px, var(--gold) 28px 32px, var(--terracotta) 32px 60px, var(--gold) 60px 64px)}
+
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
+  .brand{font-family:"Playfair Display",serif;font-weight:900;font-size:19px;color:var(--tile);text-decoration:none}
+  .lang{display:inline-flex;border:1.5px solid var(--tile);border-radius:6px;overflow:hidden;background:var(--paper)}
+  .lang button{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;letter-spacing:1px;padding:7px 14px;cursor:pointer;color:var(--tile)}
+  .lang button[aria-pressed="true"]{background:var(--tile);color:#fff}
+
+  .hero{background:var(--tile);color:#fff;position:relative;overflow:hidden;padding:48px 0 56px}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.14;
+    background-image:
+      radial-gradient(circle at 20px 20px, var(--gold) 0 6px, transparent 7px),
+      radial-gradient(circle at 60px 60px, #fff 0 6px, transparent 7px);
+    background-size:80px 80px}
+  .hero .wrap{position:relative}
+  .hero-grid{display:grid;gap:28px;grid-template-columns:1fr;align-items:center}
+  @media(min-width:800px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 10px}
+  h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(38px,9vw,66px);line-height:1;margin:0 0 14px;color:#fff}
+  h1 em{font-style:italic;color:var(--gold)}
+  .lede{font-size:clamp(17px,2.6vw,21px);color:#dbe6f1;max-width:520px;margin:0 0 24px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;font-weight:700;padding:15px 28px;border-radius:8px;text-decoration:none;font-size:16px;border:2px solid transparent}
+  .btn.primary{background:var(--terracotta);color:#fff}
+  .btn.primary:hover{background:var(--terra-d)}
+  .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .btn.ghost:hover{background:rgba(255,255,255,.12)}
+  .btn.ghost.dark{color:var(--tile);border-color:var(--tile)}
+  .btn.ghost.dark:hover{background:rgba(31,78,121,.08)}
+  .since{background:var(--paper);color:var(--ink);border-radius:14px;padding:24px;border-top:8px solid var(--terracotta)}
+  .since .big{font-family:"Playfair Display",serif;font-size:clamp(44px,10vw,72px);font-weight:900;line-height:1;color:var(--terracotta)}
+  .since p{margin:6px 0 0}
+
+  section{padding:52px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 14px;color:var(--tile-d)}
+  section .eyebrow{color:var(--terracotta)}
+  p{margin:10px 0}
+  .grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.four{grid-template-columns:repeat(4,1fr)}}
+  @media(min-width:480px) and (max-width:719px){.grid.four{grid-template-columns:1fr 1fr}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;position:relative}
+  .card::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;background:var(--gold);border-radius:4px}
+  .card h3{font-family:"Playfair Display",serif;font-size:20px;margin:0 0 6px;color:var(--ink)}
+  .card .ico{font-size:32px;line-height:1;margin-bottom:8px}
+  .card p{margin:0;color:var(--muted);font-size:15.5px}
+  .hours{list-style:none;padding:0;margin:0}
+  .hours li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .hours li:last-child{border-bottom:0}
+  .note{font-size:14.5px;color:var(--muted)}
+  .edit{display:inline-block;background:#fff4d6;border:1px dashed var(--gold);border-radius:6px;padding:2px 8px;font-size:13.5px;color:#8a6414;font-weight:700}
+  .holiday{background:var(--terracotta);color:#fff6ee;border-radius:16px;padding:34px 24px;border-bottom:10px solid var(--tile)}
+  .holiday .eyebrow{color:#ffe3c2}
+  .holiday h2,.holiday h3{color:#fff}
+  .holiday .card{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)}
+  .holiday .card::before{background:var(--gold)}
+  .holiday .card p{color:#fff6ee}
+  .holiday .btn.primary{background:var(--tile);color:#fff}
+  .holiday .btn.primary:hover{background:var(--tile-d)}
+  .holiday .edit{background:rgba(255,255,255,.16);border-color:#ffe3c2;color:#fff6ee}
+  .map{border:1px solid var(--line);width:100%;height:320px;border-radius:12px;display:block;margin-top:22px}
+  .addr{font-size:18px;font-weight:600}
+  .phone{font-family:"Playfair Display",serif;font-size:clamp(26px,6vw,36px);color:var(--terracotta);text-decoration:none;font-weight:900}
+  footer{background:var(--tile-d);color:#dbe6f1;text-align:center;padding:34px 20px;font-size:14.5px}
+  footer a{color:var(--gold)}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(247,239,226,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);display:flex;justify-content:center}
+  .sticky .btn{width:100%;max-width:420px;text-align:center}
+  @media(min-width:720px){.sticky{display:none}}
+</style>
+</head>
+<body>
+
+<div class="sample" role="note">
+  <span lang="en"><b>Sample preview</b> prepared for La Sevillana Bakery by RGF Global Ventures. Not the official site.</span>
+  <span lang="es"><b>Vista previa de muestra</b> preparada para La Sevillana Bakery por RGF Global Ventures. No es el sitio oficial.</span>
+</div>
+<div class="tiles" aria-hidden="true"></div>
+
+<div class="wrap">
+  <nav class="topbar" aria-label="Top">
+    <a class="brand" href="#top">La Sevillana Bakery</a>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </nav>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><span lang="en">Northeast El Paso &middot; Emerson St</span><span lang="es">Noreste de El Paso &middot; Calle Emerson</span></p>
+      <h1><span lang="en">Pan dulce <em>every morning</em></span><span lang="es">Pan dulce <em>cada mañana</em></span></h1>
+      <p class="lede">
+        <span lang="en">Fresh pan dulce and pan blanco, cakes for every celebration, and hot menudo and barbacoa on the weekend. The same neighborhood bakery for more than 32 years.</span>
+        <span lang="es">Pan dulce y pan blanco recién hecho, pasteles para cada celebración, y menudo y barbacoa calientitos el fin de semana. La misma panadería del barrio por más de 32 años.</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="tel:+19155920424"><span lang="en">Call (915) 592-0424</span><span lang="es">Llamar (915) 592-0424</span></a>
+        <a class="btn ghost" href="#holiday"><span lang="en">Holiday orders</span><span lang="es">Pedidos de temporada</span></a>
+      </div>
+    </div>
+    <div class="since">
+      <div class="big">32+</div>
+      <p><strong><span lang="en">years serving El Paso families</span><span lang="es">años sirviendo a las familias de El Paso</span></strong></p>
+      <p class="note"><span lang="en">Generations of neighbors have picked up their pan blanco here.</span><span lang="es">Generaciones de vecinos han comprado su pan blanco aquí.</span></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="menu">
+    <p class="eyebrow"><span lang="en">What we make</span><span lang="es">Lo que hacemos</span></p>
+    <h2><span lang="en">From the oven and the pot</span><span lang="es">Del horno y de la olla</span></h2>
+    <div class="grid four">
+      <div class="card"><div class="ico" aria-hidden="true">🥐</div><h3>Pan dulce</h3><p><span lang="en">Conchas, empanadas, cuernitos, and more, baked fresh daily.</span><span lang="es">Conchas, empanadas, cuernitos y más, horneados frescos cada día.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🎂</div><h3><span lang="en">Cakes</span><span lang="es">Pasteles</span></h3><p><span lang="en">Birthdays, quinceañeras, baptisms. Call ahead to order.</span><span lang="es">Cumpleaños, quinceañeras, bautizos. Llame con anticipación para ordenar.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🍲</div><h3>Menudo</h3><p><span lang="en">Hot menudo, the way the neighborhood likes it. Ask which days.</span><span lang="es">Menudo caliente, como le gusta al barrio. Pregunte qué días.</span></p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🌮</div><h3>Barbacoa</h3><p><span lang="en">Barbacoa by the pound or by the plate. Call ahead for large orders.</span><span lang="es">Barbacoa por libra o por plato. Llame con anticipación para pedidos grandes.</span></p></div>
+    </div>
+  </section>
+
+  <section id="holiday">
+    <div class="holiday">
+      <p class="eyebrow"><span lang="en">Christmas and New Year</span><span lang="es">Navidad y Año Nuevo</span></p>
+      <h2><span lang="en">Order ahead for the holidays</span><span lang="es">Ordene con anticipación para las fiestas</span></h2>
+      <p><span lang="en">Posadas, Nochebuena, and New Year's morning. Call and we will have it ready for you.</span><span lang="es">Posadas, Nochebuena y la mañana de Año Nuevo. Llame y lo tendremos listo para usted.</span></p>
+      <div class="grid four" style="margin-top:18px">
+        <div class="card"><h3><span lang="en">Pan dulce trays</span><span lang="es">Charolas de pan dulce</span></h3><p><span lang="en">Assorted pan dulce for the family table.</span><span lang="es">Pan dulce surtido para la mesa familiar.</span><br><span class="edit"><span lang="en">Ask about holiday pricing</span><span lang="es">Pregunte por precios de temporada</span></span></p></div>
+        <div class="card"><h3><span lang="en">Holiday cakes</span><span lang="es">Pasteles navideños</span></h3><p><span lang="en">Custom cakes for Christmas dinner.</span><span lang="es">Pasteles personalizados para la cena de Navidad.</span><br><span class="edit"><span lang="en">Ask about holiday pricing</span><span lang="es">Pregunte por precios de temporada</span></span></p></div>
+        <div class="card"><h3><span lang="en">Menudo to go</span><span lang="es">Menudo para llevar</span></h3><p><span lang="en">For New Year's morning.</span><span lang="es">Para la mañana de Año Nuevo.</span><br><span class="edit"><span lang="en">Ask about holiday pricing</span><span lang="es">Pregunte por precios de temporada</span></span></p></div>
+        <div class="card"><h3><span lang="en">Barbacoa by the pound</span><span lang="es">Barbacoa por libra</span></h3><p><span lang="en">For posadas and family gatherings.</span><span lang="es">Para posadas y reuniones familiares.</span><br><span class="edit"><span lang="en">Ask about holiday pricing</span><span lang="es">Pregunte por precios de temporada</span></span></p></div>
+      </div>
+      <p class="note" style="color:#ffe3c2;margin-top:16px"><span class="edit"><span lang="en">Order deadline: the bakery sets this</span><span lang="es">Fecha límite de pedidos: la panadería la define</span></span></p>
+      <div class="cta-row" style="margin-top:14px">
+        <a class="btn primary" href="tel:+19155920424"><span lang="en">Call to order</span><span lang="es">Llamar para ordenar</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="grid two">
+      <div>
+        <p class="eyebrow"><span lang="en">Hours</span><span lang="es">Horario</span></p>
+        <h2><span lang="en">Open early, seven days</span><span lang="es">Abrimos temprano, los siete días</span></h2>
+        <ul class="hours">
+          <li><span><span lang="en">Monday to Friday</span><span lang="es">Lunes a viernes</span></span><strong><span lang="en">Opens 7:00 AM</span><span lang="es">Abre 7:00 AM</span></strong></li>
+          <li><span><span lang="en">Saturday</span><span lang="es">Sábado</span></span><strong><span lang="en">Opens 6:30 AM</span><span lang="es">Abre 6:30 AM</span></strong></li>
+          <li><span><span lang="en">Sunday</span><span lang="es">Domingo</span></span><strong><span lang="en">Opens 6:00 AM</span><span lang="es">Abre 6:00 AM</span></strong></li>
+        </ul>
+        <p class="note"><span lang="en">Closing times: call <a href="tel:+19155920424">(915) 592-0424</a>.</span><span lang="es">Hora de cierre: llame al <a href="tel:+19155920424">(915) 592-0424</a>.</span></p>
+      </div>
+      <div>
+        <p class="eyebrow"><span lang="en">Find us</span><span lang="es">Ubicación</span></p>
+        <h2><span lang="en">Northeast El Paso</span><span lang="es">Noreste de El Paso</span></h2>
+        <p class="addr">508 Emerson St<br>El Paso, TX 79924</p>
+        <p><a class="phone" href="tel:+19155920424">(915) 592-0424</a></p>
+        <p><a class="btn ghost dark" href="https://www.google.com/maps/search/?api=1&amp;query=508+Emerson+St+El+Paso+TX" target="_blank" rel="noopener"><span lang="en">Get directions</span><span lang="es">Cómo llegar</span></a>
+        <a class="btn ghost dark" href="https://www.facebook.com/p/La-Sevillana-Bakery-100066621336650/" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map: 508 Emerson St, El Paso" src="https://www.google.com/maps?q=508+Emerson+St,+El+Paso,+TX+79924&amp;output=embed"></iframe>
+  </section>
+
+</main>
+
+<div class="tiles" aria-hidden="true"></div>
+<footer>
+  <p><strong>La Sevillana Bakery</strong> &middot; 508 Emerson St, El Paso, TX &middot; <a href="tel:+19155920424">(915) 592-0424</a></p>
+  <p><span lang="en">Sample preview by <a href="https://rfinlay.github.io/rgf-holiday-launch/">RGF Global Ventures</a>, El Paso. Not the official site. Hours and items shown are from public listings; the bakery confirms all details before launch.</span><span lang="es">Vista previa de muestra por <a href="https://rfinlay.github.io/rgf-holiday-launch/">RGF Global Ventures</a>, El Paso. No es el sitio oficial. El horario y los productos vienen de listados públicos; la panadería confirma todos los detalles antes del lanzamiento.</span></p>
+</footer>
+
+<div class="sticky"><a class="btn primary" href="tel:+19155920424"><span lang="en">📞 Call to order</span><span lang="es">📞 Llamar para ordenar</span></a></div>
+
+<script>
+(function(){
+  var html=document.documentElement, KEY='lang';
+  function set(l){
+    l = l==='es' ? 'es' : 'en';
+    html.setAttribute('data-lang', l); html.setAttribute('lang', l);
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang')===l)); });
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-set-lang')); }); });
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(!saved && /^es\b/i.test(navigator.language||'')) saved='es';
+  if(saved) set(saved);
+})();
+</script>
+</body>
+</html>
