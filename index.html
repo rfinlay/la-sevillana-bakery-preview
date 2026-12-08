@@ -23,7 +23,8 @@
   html[data-lang="es"] [lang="en"]{display:none !important}
   .wrap{max-width:960px;margin:0 auto;padding:0 20px}
   a{color:var(--terra-d)}
-  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  :focus-visible{outline:3px solid var(--tile);outline-offset:3px}
+  .hero :focus-visible,.holiday :focus-visible,footer :focus-visible{outline-color:#fff}
 
   .sample{background:var(--ink);color:#efe3d0;font-size:13px;text-align:center;padding:8px 14px;line-height:1.4}
   .sample b{color:var(--gold)}
@@ -34,7 +35,9 @@
 
   .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
   .brand{font-family:"Playfair Display",serif;font-weight:900;font-size:19px;color:var(--tile);text-decoration:none}
-  .lang{display:inline-flex;border:1.5px solid var(--tile);border-radius:6px;overflow:hidden;background:var(--paper)}
+  .lang{display:inline-flex;border:1.5px solid var(--tile);border-radius:6px;background:var(--paper)}
+  .lang button{border-radius:4px}
+  .lang button:focus-visible{outline-offset:-3px}
   .lang button{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;letter-spacing:1px;padding:7px 14px;cursor:pointer;color:var(--tile)}
   .lang button[aria-pressed="true"]{background:var(--tile);color:#fff}
 
@@ -47,13 +50,13 @@
   .hero .wrap{position:relative}
   .hero-grid{display:grid;gap:28px;grid-template-columns:1fr;align-items:center}
   @media(min-width:800px){.hero-grid{grid-template-columns:1.1fr .9fr}}
-  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 10px}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:#f3cf7a;margin:0 0 10px}
   h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(38px,9vw,66px);line-height:1;margin:0 0 14px;color:#fff}
   h1 em{font-style:italic;color:var(--gold)}
   .lede{font-size:clamp(17px,2.6vw,21px);color:#dbe6f1;max-width:520px;margin:0 0 24px}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-block;font-weight:700;padding:15px 28px;border-radius:8px;text-decoration:none;font-size:16px;border:2px solid transparent}
-  .btn.primary{background:var(--terracotta);color:#fff}
+  .btn.primary{background:var(--terra-d);color:#fff}
   .btn.primary:hover{background:var(--terra-d)}
   .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
   .btn.ghost:hover{background:rgba(255,255,255,.12)}
@@ -65,7 +68,7 @@
 
   section{padding:52px 0;border-bottom:1px solid var(--line)}
   h2{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 14px;color:var(--tile-d)}
-  section .eyebrow{color:var(--terracotta)}
+  section .eyebrow{color:var(--terra-d)}
   p{margin:10px 0}
   .grid{display:grid;gap:18px;grid-template-columns:1fr}
   @media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.four{grid-template-columns:repeat(4,1fr)}}
@@ -80,7 +83,7 @@
   .hours li:last-child{border-bottom:0}
   .note{font-size:14.5px;color:var(--muted)}
   .edit{display:inline-block;background:#fff4d6;border:1px dashed var(--gold);border-radius:6px;padding:2px 8px;font-size:13.5px;color:#8a6414;font-weight:700}
-  .holiday{background:var(--terracotta);color:#fff6ee;border-radius:16px;padding:34px 24px;border-bottom:10px solid var(--tile)}
+  .holiday{background:var(--terra-d);color:#fff6ee;border-radius:16px;padding:34px 24px;border-bottom:10px solid var(--tile)}
   .holiday .eyebrow{color:#ffe3c2}
   .holiday h2,.holiday h3{color:#fff}
   .holiday .card{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)}
